@@ -12,6 +12,3 @@ function sayAge(){
     console.log("my age is" + age)
 }
 
-function isAdult(){
-    return age >= 18;
-}
